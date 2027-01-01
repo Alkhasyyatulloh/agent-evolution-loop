@@ -1,0 +1,12 @@
+// Nadi example: the promotion gate in Al's own language.
+fn promotable(passed: NonNegative, total: Positive, better: Bool) -> Bool {
+    passed == total && better
+}
+fn main() needs { io } {
+    let ok = promotable(40, 40, true)
+    print("candidate promotable=${ok}")
+}
+test "gate" {
+    assert(promotable(40, 40, true) == true)
+    assert(promotable(39, 40, true) == false)
+}
