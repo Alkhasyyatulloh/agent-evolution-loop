@@ -1,0 +1,6 @@
+[package]
+name = "agent-evolution-loop"
+version = "0.1.0"
+edition = "2021"
+description = "Automatic evolution loop for AI agents: candidate generations, measured score, rollback, audit."
+license = "MIT"
